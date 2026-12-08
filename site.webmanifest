@@ -1,0 +1,27 @@
+{
+  "name": "IPTV STUDIO",
+  "short_name": "IPTV",
+  "description": "Stream in 4K and 8K with over 55,000 live channels and 200,000+ VOD. Try the free trial or pick a plan to start watching today. Try it free for 24 hours.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080a",
+  "theme_color": "#8A2BE2",
+  "icons": [
+    {
+      "src": "assets/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
